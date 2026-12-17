@@ -6,8 +6,8 @@
 - 📕 正在学习 Javascript 和 Typescript
 - 🐟 想摸鱼
 
-![](https://github.com/zhyib/github-stats/blob/master/generated/languages.svg)
-![](https://github.com/zhyib/github-stats/blob/master/generated/overview.svg)
+![](https://github.com/zhyib/github-stats/blob/generated/generated/languages.svg)
+![](https://github.com/zhyib/github-stats/blob/generated/generated/overview.svg)
 
 <!--
 **zhyib/zhyib** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
